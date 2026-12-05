@@ -1,13 +1,13 @@
 {
-  "name": "វត្តមានគ្រូ 教师考勤",
-  "short_name": "教师考勤",
+  "name": "DH Attendance",
+  "short_name": "DH Attend",
   "description": "Teacher attendance",
-  "start_url": "./index.html?v=2",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#1c2b5e",
-  "theme_color": "#1c2b5e",
+  "background_color": "#0a4c9c",
+  "theme_color": "#0a4c9c",
   "icons": [
     {
       "src": "icon-192.png?v=2",
